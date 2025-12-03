@@ -1,0 +1,6 @@
+method,metric,value
+shap,deletion_auc_mean,0.6700687499999998
+shap,insertion_auc_mean,0.9189729166666666
+lime,deletion_auc_mean,0.7263520833333332
+lime,insertion_auc_mean,0.8791062499999999
+shap_vs_lime,kendall_tau_mean,0.3174712643678161
